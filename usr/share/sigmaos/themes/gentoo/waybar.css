@@ -1,0 +1,23 @@
+/* Gentoo SigmaOS Waybar theme – Gentoo Blue‑Yellow palette */
+window#waybar {
+    background: rgba(0, 51, 102, 0.8);
+    color: #d0d0d0;
+}
+module.text.text {
+    color: #d0d0d0;
+}
+module.text.background {
+    background: rgba(0, 51, 102, 0.8);
+}
+#clock {
+    color: #fcc419;
+}
+#battery {
+    color: #fcc419;
+}
+#network {
+    color: #fcc419;
+}
+#audio {
+    color: #7a9611;
+}
