@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-gentoo-maintenance
-description: Maintain SigmaOS-theme-gentoo (sigmaos): SigmaOS visual theme for gentoo-based systems
+description: "Maintain SigmaOS-theme-gentoo (sigmaos): SigmaOS visual theme for gentoo-based systems"
 ---
 
 # SigmaOS-theme-gentoo Maintenance & Parity Skill
